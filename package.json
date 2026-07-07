@@ -1,0 +1,15 @@
+{
+  "name": "@ai-native-solutions/aws-s3-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP proxy for AWS S3 · sovereign estate wrapper · docs: https://docs.aws.amazon.com/AmazonS3/latest/API/",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/aws-s3-api.git"
+  }
+}
