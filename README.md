@@ -1,18 +1,19 @@
-# aws-s3-api
+# aws-s3 API
 
-Sovereign HTTP proxy for **AWS S3** · exposes SDK methods over REST.
+> Sovereign API wrapper for AWS S3 · AI-Native Solutions estate · MIT
 
-## Endpoints
-- `GET /` — metadata + available methods
-- `GET /health` — health check
-- `POST /call/:method` — invoke SDK method with JSON body as params
+## Install
 
-## Env
-`AWS_S3_API_KEY` required.
-
-## Run
-```bash
-npm install && npm start
+```
+npm install @ai-native-solutions/aws-s3-api
 ```
 
-MIT · AI-Native Solutions estate.
+## Links
+
+- FallMarket listing: https://sjgant80-hub.github.io/fallmarket/listing.html?id=aws-s3-api
+- Source: https://github.com/sjgant80-hub/aws-s3-api
+
+
+## License
+
+MIT · Copyright 2026 AI-Native Solutions · https://ai-nativesolutions.com
